@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  background-color:rgb(249, 249, 249);
+}
+.container{
+  border: 1px solid white;
+  margin: 5px 250px;
+  background-color: white;
+
+}
+h1{
+   padding: 10px; 
+  background-color:rgb(246, 159, 53);
+}
+.section1{
+  display: flex;
+
+  padding-bottom: 20px;
+}
+h3{
+  margin: 10px;
+  padding-top: 10px;
+padding-left: 30px;
+background-color:rgb(244, 194, 133);
+}
+.row1,.row2,.row3{
+padding-left: 5px;
+}
+label,input{
+  padding: 5px; 
+}
+table,.skills,.submit{
+  margin: 10px;
+}
+.submit{
+  border: 1px solid rgb(197, 130, 6);
+  border-radius: 8px;
+ padding: 10px 20px;
+ background-color:rgb(246, 159, 53);
+ cursor: pointer;
+}
